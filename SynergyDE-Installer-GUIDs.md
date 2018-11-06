@@ -1,7 +1,7 @@
 # Overview
 In order for Powershell DSC's MsiPackage Task to work you MUST provide the `PackageGuid` ([Powershell DSC: MsiPackage](https://github.com/PowerShell/PSDscResources#msipackage)). There are a couple of ways to get this GUID but the easiest is to use Orca ([Microsoft Docs: Orca.exe](https://docs.microsoft.com/en-us/windows/desktop/msi/orca-exe)), Look at the `Property` Table then Look at the `ProductCode`
 
-In theory Synergex should document this themselves (See [Synergex Ideas:  Consider Documenting ProductCode (PackageGuid) Information For Each Runtime Installer](https://synergexresourcecenter.force.com/siteidea?id=0870d000000XjjiAAC); however until they do we can use this wiki.
+In theory, Synergex should document this themselves, but currently do not (See [Synergex Ideas:  Consider Documenting ProductCode (PackageGuid) Information For Each Runtime Installer](https://synergexresourcecenter.force.com/siteidea?id=0870d000000XjjiAAC)). However, until they do, we can use this wiki.
 
 # Versions
 ## 10.3.1B
