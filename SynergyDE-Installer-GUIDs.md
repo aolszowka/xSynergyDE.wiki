@@ -4,6 +4,18 @@ In order for Powershell DSC's MsiPackage Task to work you MUST provide the `Pack
 In theory Synergex should document this themselves; however until they do we can use this wiki.
 
 # Versions
+## 10.3.1B
+### 101SDE1031B
+`{19060738-D564-467E-8389-23EEC004FE15}`
+### 104SDE1031B
+`{AFB229F7-BC84-43D3-BC8F-A76A1440EC3C}`
+
+## 10.3.3E
+### 101SDE1033E
+`{CFAE637E-A59F-49FC-A1C1-BBCB7C356E6A}`
+### 104SDE1033E
+`{F8241E20-562A-45E0-AA45-040FAD6AAD9E}`
+
 ## 10.3.3F
 ### 101SDE1033F
 `{BA4D0151-279D-4D5A-914F-F8E875643990}`
